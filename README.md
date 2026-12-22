@@ -3,6 +3,7 @@
 [![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/berry-volume-replication/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/berry-volume-replication)
 [![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/berry-volume-replication/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/berry-volume-replication)
 [![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/berry-volume-replication/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/berry-volume-replication)
+[![I used this research](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/berry-volume-replication/used.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/issues/1#issuecomment-7968585691 "Add a public thumbs-up reaction to this project's comment")
 
 <img src="reports/figures/01_workflow_diagram.jpg" alt="Cluster volume estimation workflow" width="100%">
 
