@@ -1,5 +1,9 @@
 # Public-data replication of smartphone-based grape cluster volume estimation
 
+[![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/berry-volume-replication/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/berry-volume-replication)
+[![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/berry-volume-replication/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/berry-volume-replication)
+[![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/berry-volume-replication/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/berry-volume-replication)
+
 <img src="reports/figures/01_workflow_diagram.jpg" alt="Cluster volume estimation workflow" width="100%">
 
 This repository is a method replication of the cluster-volume part of:
